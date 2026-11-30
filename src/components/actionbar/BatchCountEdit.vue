@@ -8,7 +8,7 @@
     :aria-label="t('menu.batchCount')"
   >
     <div
-      class="flex h-full w-14 overflow-hidden rounded-l-lg bg-secondary-background"
+      class="flex h-full w-20 overflow-hidden rounded-l-lg bg-secondary-background"
     >
       <input
         ref="batchCountInputRef"
@@ -26,7 +26,7 @@
         <Button
           variant="secondary"
           size="unset"
-          :aria-label="t('g.increment')"
+          :aria-label="t('g.decrement')"
           :class="cn(stepButtonClass, incrementButtonClass)"
           :disabled="isIncrementDisabled"
           @click="incrementBatchCount"
@@ -36,7 +36,7 @@
         <Button
           variant="secondary"
           size="unset"
-          :aria-label="t('g.decrement')"
+          :aria-label="t('g.increment')"
           :class="cn(stepButtonClass, decrementButtonClass)"
           :disabled="isDecrementDisabled"
           @click="decrementBatchCount"
